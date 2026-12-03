@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.5 (2026-12)
+
+- **New Fn-key action: "Monitors: all / only the second one".** One press puts everything on the second monitor (e.g. while the main monitor is used by a laptop on its other input), the next press brings back the Windows "Extend" layout. Windows moves the windows. No admin rights needed. Choose it on the Settings > Fn keys tab (e.g. for Fn + F3). To keep a specific monitor, add `MonitorKeep=<part of its name>` to the `[Features]` section of `settings.ini`.
+
 ## 3.4 (2026-11)
 
 - **Clearer warning when the Fn / Lock patch is missing** (e.g. after pairing the keyboard again): the tray icon gets a red "!" badge and its tooltip says so until the patch is applied. A single click on the tray icon (or the new tray menu item) applies the patch. The notification is still shown once.

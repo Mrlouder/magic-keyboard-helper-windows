@@ -22,7 +22,7 @@ The model number is printed on the bottom of the keyboard. Other models are not 
 
 ## Features
 
-- **Fn + F1-F12:** the functions printed on the keys (brightness of the laptop screen and of external monitors, Task View, search, dictation, media, volume). Each one can be changed on the Settings > Fn keys tab.
+- **Fn + F1-F12:** the functions printed on the keys (brightness of the laptop screen and of external monitors, Task View, search, dictation, media, volume). Each one can be changed on the Settings > Fn keys tab, e.g. to **switch between all monitors and only the second one** (handy when the main monitor is in use by a laptop on its other input).
 - **Fn lock:** F1-F12 give the printed functions without Fn, and Fn + F-key gives the plain F-key (like the Mac default).
 - **Globe shortcuts:** Fn + E emoji, C quick settings, N notifications, H desktop, F full screen.
 - **Fn + Backspace / arrows:** Delete, Home / End / Page Up / Page Down. **Fn + Ctrl + arrows** snap the window (Win + arrows).
