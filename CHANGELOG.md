@@ -1,5 +1,21 @@
 # Changelog
 
+## 3.7 (2026-12)
+
+New:
+
+- **Custom actions:** Fn + F1-F12, Fn + a letter and Fn + 1-9 can open a program, file, folder or web page, or press a key combination. Set them on the Settings > Fn keys tab ("Custom action...") and on the new Custom keys tab.
+- **Tells you about new versions:** once a day the app asks GitHub for the latest version number and shows a notification and a tray menu item. Nothing is downloaded or installed by itself. Can be switched off (Settings > Features); Settings > Status has a "Check for a new version" button.
+- The download now includes AutoHotkey 2.0.35 (was 2.0.21), with several keyboard hook fixes.
+
+Fixed (version 3.6 was not released separately):
+
+- **A held key no longer repeats one-time actions.** Holding Fn + F3 / F8 / F10 etc. a bit too long flipped the monitors, play / pause or mute back and forth. Now they run once per key press; only brightness and volume repeat.
+- **Holding F5 no longer starts dictation.** The key repeat was taken for a double tap.
+- **Battery:** the time-left estimate starts again when the keyboard was charged while the PC was off or not connected (it gave far too many days before), the reminders are armed again in this case, and there is no "time to charge" reminder while the keyboard is on power. Clicking the battery line in the tray menu now also answers when the keyboard is not connected.
+- **More robust start:** a damaged number in `settings.ini` gives the default value, and a blocked Task Scheduler (e.g. on a company PC) no longer stops the rest of the app from starting.
+- Smaller fixes: the text shown when holding the Lock key fits the on-screen display, closing the Settings window while it waits for a key gives no error, `Restore original...` reports a failed restore.
+
 ## 3.5 (2026-12)
 
 - **New Fn-key action: "Monitors: all / only the second one".** One press puts everything on the second monitor (e.g. while the main monitor is used by a laptop on its other input), the next press brings back the Windows "Extend" layout. Windows moves the windows. No admin rights needed. Choose it on the Settings > Fn keys tab (e.g. for Fn + F3). To keep a specific monitor, add `MonitorKeep=<part of its name>` to the `[Features]` section of `settings.ini`.

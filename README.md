@@ -22,7 +22,8 @@ The model number is printed on the bottom of the keyboard. Other models are not 
 
 ## Features
 
-- **Fn + F1-F12:** the functions printed on the keys (brightness of the laptop screen and of external monitors, Task View, search, dictation, media, volume). Each one can be changed on the Settings > Fn keys tab, e.g. to **switch between all monitors and only the second one** (handy when the main monitor is in use by a laptop on its other input).
+- **Fn + F1-F12:** the functions printed on the keys (brightness of the laptop screen and of external monitors, Task View, search, dictation, media, volume). Each one can be changed on the Settings > Fn keys tab, e.g. to **switch between all monitors and only the second one** (handy when the main monitor is in use by a laptop on its other input). Held keys repeat only for brightness and volume.
+- **Custom actions:** Fn + F1-F12, Fn + a letter or Fn + 1-9 opens a program, file, folder or web page, or presses a key combination of your choice.
 - **Fn lock:** F1-F12 give the printed functions without Fn, and Fn + F-key gives the plain F-key (like the Mac default).
 - **Globe shortcuts:** Fn + E emoji, C quick settings, N notifications, H desktop, F full screen.
 - **Fn + Backspace / arrows:** Delete, Home / End / Page Up / Page Down. **Fn + Ctrl + arrows** snap the window (Win + arrows).
@@ -31,6 +32,7 @@ The model number is printed on the bottom of the keyboard. Other models are not 
 - **Battery level** in the tray, time-left estimate, low battery reminders, charging icon. No extra software needed.
 - **Key remaps** (replaces PowerToys Keyboard Manager), stored by physical key, so they work with any Windows keyboard layout. One-click **Apple ISO key fix** for UK / German / Hungarian etc. keyboards.
 - **Patch watch:** if the Fn / Lock patch is lost (e.g. after pairing the keyboard again), the tray icon gets a red "!" badge, and a single click on it applies the patch again.
+- **New version notice:** once a day the app asks GitHub for the latest version number and tells you if there is a newer one. It never downloads or installs anything by itself.
 - **Alt + mouse wheel** = volume. **Double-tap F5** = dictation (optional).
 
 Everything can be switched on or off in the Settings window (double-click the tray icon).
@@ -94,6 +96,17 @@ If you use PowerToys Keyboard Manager, its single key remaps are imported on the
 Modifier combinations such as Alt + F4 and Ctrl + F5 always keep their normal meaning.
 
 Tip: "Switch audio output" is one of the Fn-key actions. It sends Alt + F6, the hotkey you can set in [SoundSwitch](https://soundswitch.aaflalo.me/) (Windows has no built-in hotkey for this).
+
+## Custom actions
+
+- **Fn + F1-F12:** Settings > Fn keys, choose "Custom action..." at the end of the list. The `...` button next to the list edits it later.
+- **Fn + letter or 1-9:** Settings > Custom keys > Add. A custom key replaces the globe shortcut on the same letter.
+
+An action either opens something (a program, a file, a folder, or a link such as `https://claude.ai` or `spotify:`) or presses a key combination. `File...` starts in the Start menu folder, so installed programs are easy to find. The actions are stored in `settings.ini`, section `[FnCustom]`.
+
+## Privacy
+
+The only network request of the app is the daily version check: it reads the public release information of this repository from `api.github.com` (GitHub sees your IP address and the app's version number). Switch it off with Settings > Features > "Tell me when there is a new version".
 
 ## How the Fn and Lock keys work without a driver
 

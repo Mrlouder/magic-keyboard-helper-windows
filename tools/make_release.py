@@ -5,8 +5,7 @@ patch, the icons, the README and the unchanged AutoHotkey64.exe runtime (with it
 GPL license), so users do not need to install AutoHotkey.
 
 The AutoHotkey zip is downloaded from autohotkey.com and checked against a pinned
-SHA-256 (the same hash is published at autohotkey.com and on the AutoHotkey GitHub
-release). Python 3.8+ standard library only.
+SHA-256 (the same hash is shown on the AutoHotkey GitHub release). Python 3.8+ standard library only.
 
 Usage:
     python tools/make_release.py                  # build
@@ -22,9 +21,9 @@ import sys
 import urllib.request
 import zipfile
 
-AHK_VERSION = "2.0.21"
+AHK_VERSION = "2.0.35"
 AHK_URL = f"https://www.autohotkey.com/download/2.0/AutoHotkey_{AHK_VERSION}.zip"
-AHK_SHA256 = "7386f45be928f0825ffbe78811187636d72efcbd264e2fd406e7e045d681a626"
+AHK_SHA256 = "d7f5b40cfadcdab20cf3f1534d0a27bc7cc1a269731e4c4dad8525ca018f1e45"
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "dist")

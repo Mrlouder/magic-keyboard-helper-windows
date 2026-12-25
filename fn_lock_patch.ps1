@@ -73,6 +73,7 @@ try {
         if ($Restore) {
             if (-not (Test-Path $backup)) { throw "No backup found: $backup. Remove the keyboard in Bluetooth settings and pair it again, that also restores the original." }
             reg.exe import "$backup" | Out-Null
+            if ($LASTEXITCODE -ne 0) { throw "Could not restore the backup: $backup" }
             Write-Host "Restored from the backup: $backup" -ForegroundColor Green
             continue
         }
